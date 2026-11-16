@@ -13,7 +13,7 @@ League Localization Program supports changing the following language configurati
 - TEAMFIGHT TACTICS
     - GAME TEXT LANGUAGE
 
-For Riot Client language and TFT game text language, the program only makes the change once to the corresponding config files. For LoL game text language, the program detects the corresponding language config file and changes the language to the target one in a loop, until League Client is launched. During the process, users may press <ins>Esc</ins> to cancel the loop in advance.
+For Riot Client language, the program only makes the change once to the corresponding config files. For LoL and TFT game text language, the program detects the corresponding language config file and changes the language to the target one in a loop, until League Client is launched. During the process, users may press <ins>Esc</ins> to cancel the loop in advance.
 
 ## Target Users
 1. Chinese (**China**) users.
