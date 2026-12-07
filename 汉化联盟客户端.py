@@ -7,7 +7,7 @@ from ruamel.yaml.comments import CommentedMap
 from ruamel.yaml.representer import RoundTripRepresenter
 from ruamel.yaml.nodes import ScalarNode
 
-AVAILABLE_LOCALES: list[str] = ["ar_AE", "cs_CZ", "el_GR", "pL_PL", "ro_RO", "hu_HU", "en_GB", "de_DE", "es_ES", "it_IT", "fr_FR", "ja_JP", "ko_KR", "es_MX", "es_AR", "pt_BR", "en_US", "en_AU", "ru_RU", "tr_TR", "ms_MY", "en_PH", "en_SG", "th_TH", "vi_VN", "id_ID", "zh_MY", "zh_CN", "zh_TW"]
+AVAILABLE_LOCALES: list[str] = ["ar_AE", "cs_CZ", "el_GR", "pl_PL", "ro_RO", "hu_HU", "en_GB", "de_DE", "es_ES", "it_IT", "fr_FR", "ja_JP", "ko_KR", "es_MX", "es_AR", "pt_BR", "en_US", "en_AU", "ru_RU", "tr_TR", "ms_MY", "en_PH", "en_SG", "th_TH", "vi_VN", "id_ID", "zh_MY", "zh_CN", "zh_TW"]
 RIOT_CLIENT_PATH: str = "C:/Riot Games/Riot Client/RiotClientServices.exe"
 RC_LOC_PATH: str = os.path.expanduser("~/AppData/Local/Riot Games/Riot Client/Config/RiotClientSettings.yaml").replace("\\", "/")
 LOL_LIVE_LOC_PATH: str = "C:/ProgramData/Riot Games/Metadata/league_of_legends.live/league_of_legends.live.product_settings.yaml"
